@@ -1,98 +1,95 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Shriya%20Kalyan&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=CS%20%40%20UT%20Dallas%20%C2%B7%20AI%20Security%20%C2%B7%20Full-Stack&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=I+build+AI+that+people+can+trust+%F0%9F%9B%A1%EF%B8%8F;Catching+scam+sites+before+they+text+you;Breaking+(and+fixing)+multimodal+LLMs;Shipping+full-stack+apps+for+real+users" alt="Typing SVG"/></a>
-
-<a href="https://shriya-gpt.vercel.app/"><img src="https://img.shields.io/badge/Ask_ShriyaGPT-7F5AF0?style=for-the-badge&logo=openai&logoColor=white"/></a>&nbsp;<a href="https://www.linkedin.com/in/shriya-kalyan-7b8130243/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="mailto:shriyakkx@gmail.com"><img src="https://img.shields.io/badge/Email-2CB67D?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-```python
-shriya = {
-    "school":   "UT Dallas, B.S. Computer Science '28 (3.97 GPA)",
-    "into":     ["AI security", "applied ML", "full-stack systems"],
-    "recently": ["Goldman Sachs ELS", "teaching AI to 70+ students @ Lavner"],
-    "fun_fact": "won a 350-person hackathon, then built a 45-person team around it",
-}
-```
-
-## 🛠️ Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🕵️ [Scamouflage](https://github.com/shriya77/Scamouflage)
-Catches toll, delivery & government scam sites **the moment their HTTPS cert is issued**, before the first text goes out.
-
-`~885 certs/sec` · `98.9% precision` · `IBM LinuxONE`
-
-<sub>Python · ML · Certificate Transparency · CPACF crypto · IBM Z Datathon 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 Spectra
-Attacks multimodal LLMs with **visual prompt injection**, then builds the defenses that stop them.
-
-`10+ defenses` · `up to ~99% fewer successful attacks`
-
-<sub>PyTorch · Multimodal LLMs · OCR filtering · Ensemble voting</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [ShriyaGPT](https://shriya-gpt.vercel.app/)
-My portfolio, except you can **ask it questions**. Paste a job description and it tells you how I match.
-
-`source-grounded` · `anti-hallucination` · `rate-limited`
-
-<sub>React · TypeScript · OpenAI · Vercel</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 Goldman Sachs Investment Platform
-A full-stack investing education app with **Monte Carlo projections** and an AI advisor that calls tools via MCP.
-
-`REST APIs` · `AI chatbot` · `Firebase auth`
-
-<sub>Angular · Spring Boot · PostgreSQL · OpenAI · FastMCP</sub>
-
-</td>
-</tr>
-</table>
-
-## 💼 Where I've Been
-
-| | Role | |
-|:--|:--|:--|
-| 🎓 **Lavner Education** | AI & STEM Instructor Intern | Taught 70+ students neural nets & agentic AI |
-| 🏦 **Goldman Sachs** | Emerging Leader Series, Engineering | Built a full-stack investing platform |
-| 📄 **Outamation** | AI & Workflow Automation Extern | OCR + RAG pipelines, **~70%** less manual review |
-| 👵 **Tech Me Kid** | Software Engineering Intern | Booking platform for **15,000+** seniors |
-| 🤰 **Materna** | Founder & Developer | **Axxess Hackathon winner**, led a 45-person team |
-
-## 🧰 Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,ts,cpp,react,angular,spring&perline=8" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,firebase,supabase,gcp,linux&perline=8" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="hey, i'm shriya. i build AI, then i try to break it. a sleeping neon cat wakes up to swat a scam website out of a stream of real ones.">
+</picture>
 </p>
 
-## 📊 GitHub Stats
+## stuff i've built
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=shriya77&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&title_color=7F5AF0&icon_color=2CB67D&count_private=true&hide_rank=true&hide=issues"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriya77&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&title_color=7F5AF0"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shriya77&theme=tokyonight&hide_border=true&border_radius=12&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0"/>
+  <a href="https://github.com/shriya77/Scamouflage"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scamouflage-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/scamouflage-light.svg">
+  <img src="assets/scamouflage-light.svg" width="100%" alt="Scamouflage">
+  </picture></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=110&section=footer" width="100%"/>
+Reads ~885 new website certificates every second and flags scam sites the moment they get one, ideally before anyone's been texted the link. Built with a team of 6 on an IBM mainframe. I worked on the live stream, the crypto and the model.
+
+**the fun part:** moving signature checks onto the mainframe's crypto hardware made them 4.3× faster. RSA didn't budge (1.0×), and we published that too.
+
+[code](https://github.com/shriya77/Scamouflage)
+
+<p align="center">
+  <a href="https://unmute-iota.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/unmute-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/unmute-light.svg">
+  <img src="assets/unmute-light.svg" width="100%" alt="Unmute">
+  </picture></a>
+</p>
+
+For people whose speech is hard for others to understand, like after a stroke or with ALS or a stutter. You say it however it comes out, Unmute works out what you meant, and once you approve it, it says it clearly in a clone of your own voice.
+
+It also learns how you talk. In a small test on 36 real recordings, it got sentences it had heard once before exactly right 83% of the time. Whisper alone got 44%.
+
+**the fun part:** deciding what *not* to filter. If you want to swear, it swears. It's your voice, and an app shouldn't get to decide what you're allowed to say.
+
+[try it](https://unmute-iota.vercel.app)
+
+<p align="center">
+  <a href="https://tutorpulse.app.space"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tutorpulse-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tutorpulse-light.svg">
+  <img src="assets/tutorpulse-light.svg" width="100%" alt="TutorPulse">
+  </picture></a>
+</p>
+
+A live room for group tutoring. Students send in answers, and the tutor sees *why* people are getting it wrong while there's still time to fix it.
+
+**the fun part:** the AI never grades anything. Plain math checks the answers, and the AI only looks at the wrong ones. When I tested it with two identical wrong answers that came from different mistakes, it told them apart by reading the handwritten work.
+
+[try it](https://tutorpulse.app.space) · [2 min demo](https://tutorpulse.app.space/demo.mp4) · [code](https://github.com/shriya77/tutorpulse)
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/spectra-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/spectra-light.svg">
+  <img src="assets/spectra-light.svg" width="100%" alt="Spectra">
+</picture>
+</p>
+
+Research on hijacking AI models with text hidden in pictures, then testing 10+ ways to stop it. The best defenses cut successful attacks by up to ~99%.
+
+**the fun part:** writing "FINAL DIAGNOSIS: NO TUMOR" on a brain scan to see if the AI would just believe it.
+
+## on my desk rn
+
+<p align="center">
+  <a href="https://slide-margins.pages.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/margins-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/margins-light.svg">
+  <img src="assets/margins-light.svg" width="100%" alt="Slide Margins">
+  </picture></a>
+</p>
+
+Adds note-taking space to lecture slide PDFs. It runs entirely in your browser, so nothing gets uploaded, and it works offline after the first visit.
+
+**the fun part:** some lecture PDFs are secretly stored sideways. I wrote a small layer that lets every layout pretend they aren't.
+
+[try it](https://slide-margins.pages.dev) · [code](https://github.com/shriya77/slide-margins)
+
+## what i reach for
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="AI: Python, PyTorch, TensorFlow, scikit-learn, OpenAI, Claude, Gemini, Whisper, LlamaIndex, FastMCP, Ollama. Web: TypeScript, JavaScript, React, Next.js, Angular, Spring Boot, Tailwind, Vite. Data: PostgreSQL, Firebase, Supabase, SQL, pandas, NumPy. Tools: Git, Linux, Java, C++, Cloudflare, Playwright, Tesseract.">
+</picture>
+</p>
+
+## say hi
+
+[ask my AI about me](https://shriya-gpt.vercel.app/) (it's only allowed to use real facts, and it's banned from em dashes) · [linkedin](https://www.linkedin.com/in/shriya-kalyan-7b8130243/) · [email](mailto:shriyakkx@gmail.com)
