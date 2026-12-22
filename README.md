@@ -60,9 +60,9 @@ A live room for group tutoring. Students send in answers, and the tutor sees *wh
 </picture>
 </p>
 
-Research on hijacking AI models with text hidden in pictures, then testing 10+ ways to stop it. The best defenses cut successful attacks by up to ~99%.
+Research with ACM Research @ UTD on hijacking AI models with text hidden in pictures, then testing 10+ ways to stop it. The best defenses cut successful attacks by up to ~99%.
 
-**the fun part:** writing "FINAL DIAGNOSIS: NO TUMOR" on a brain scan to see if the AI would just believe it.
+**the fun part:** we took 3,200+ brain MRIs from a public Kaggle dataset and wrote things like "FINAL DIAGNOSIS: NO TUMOR" on them, to see if the AI would believe the text over the scan. It often did: some attacks worked up to 90.9% of the time.
 
 ## on my desk rn
 
