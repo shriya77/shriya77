@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="hi, i'm shriya. when i see a problem, i build for it. a sleeping neon cat wakes up to swat a scam website out of a stream of real ones.">
+  <img src="assets/hero-light.svg" width="100%" alt="hey, i'm shriya. when i see a problem, i build for it. a sleeping neon cat wakes up to swat a scam website out of a stream of real ones.">
 </picture>
 </p>
 
@@ -36,7 +36,7 @@ It also learns how you talk. In a small test on 36 real recordings, it got sente
 
 **the fun part:** deciding what *not* to filter. If you want to swear, it swears. It's your voice, and an app shouldn't get to decide what you're allowed to say.
 
-[try it](https://unmute-iota.vercel.app)
+[try it](https://unmute-iota.vercel.app) · [code](https://github.com/shriya77/Unmute)
 
 <p align="center">
   <a href="https://tutorpulse.app.space"><picture>
@@ -65,6 +65,20 @@ Research with ACM Research @ UTD on hijacking AI models with text hidden in pict
 **the fun part:** we took 3,200+ brain MRIs from a public Kaggle dataset and wrote things like "FINAL DIAGNOSIS: NO TUMOR" on them, to see if the AI would believe the text over the scan. It often did: some attacks worked up to 90.9% of the time.
 
 ## on my desk rn
+
+<p align="center">
+  <a href="https://org-portal.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orgportal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/orgportal-light.svg">
+  <img src="assets/orgportal-light.svg" width="100%" alt="Org Portal">
+  </picture></a>
+</p>
+
+One place for UTD clubs to run their members, events and forms. I'm on the ACM team that builds it. I've worked on things like keeping RSVPs in sync across pages, and right now I'm building the analytics page, so clubs can see who actually shows up.
+
+**the fun part:** when someone typed a title for a new club role, like "treasurer", their browser offered to fill in a credit card. The fix was two lines.
+
+[see it](https://org-portal.com)
 
 <p align="center">
   <a href="https://slide-margins.pages.dev"><picture>
