@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="hey, i'm shriya. i build AI, then i try to break it. a sleeping neon cat wakes up to swat a scam website out of a stream of real ones.">
+  <img src="assets/hero-light.svg" width="100%" alt="hey, i'm shriya. when i see a problem, i build for it. a sleeping neon cat wakes up to swat a scam website out of a stream of real ones.">
 </picture>
 </p>
 
